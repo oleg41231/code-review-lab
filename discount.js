@@ -12,4 +12,4 @@ function getDiscount(user, amount) {
 }
 
 module.exports = { getDiscount };
-function brokenSyntax( {
+// Проверка синтаксиса выполняется в CI.

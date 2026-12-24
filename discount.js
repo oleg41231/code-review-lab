@@ -12,3 +12,4 @@ function getDiscount(user, amount) {
 }
 
 module.exports = { getDiscount };
+// Проверка синтаксиса выполняется в CI.
